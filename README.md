@@ -5,7 +5,7 @@ Built with the STRADA design system. No framework, no backend, no build step.
 
 ![DOM v2.3.4](https://img.shields.io/badge/DOM-v2.3.4-4f8cff?style=flat-square) ![License: AGPL v3 or later](https://img.shields.io/badge/License-AGPL--3.0--or--later-success?style=flat-square) ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue?style=flat-square)
 
-The DOM ontology itself is in this repository: [`dom-v2_3_4.owl`](dom-v2_3_4.owl) (4 macro-processes, 14 capabilities, 84 sub-capabilities, 516 KPIs, 27 stakeholders, 341 relations between capabilities).
+The DOM ontology itself is in this repository: [`dom-v2_3_4.owl`](dom-v2_3_4.owl) (4 macro-processes, 14 capabilities, 84 sub-capabilities, 516 KPIs, 27 stakeholders, 341 relations between capabilities). To query it, see the guide [`dom-ontology-briefing-v2.3.4.pdf`](dom-ontology-briefing-v2.3.4.pdf): architecture, loading, and 22 SPARQL queries ready to copy.
 
 ---
 
@@ -42,6 +42,7 @@ python3 -m http.server 8080
 dom-taxonomy/
 ├── index.html          ← Single-file application (Matrix + Hierarchy views)
 ├── dom-v2_3_4.owl      ← DOM ontology (RDF/XML), source of all the content
+├── dom-ontology-briefing-v2.3.4.pdf ← User briefing and SPARQL query guide
 ├── taxonomy.json       ← Node graph: L1 / L2 / L3 (generated from OWL)
 ├── sections.json       ← 15-section content per capability (generated from OWL)
 ├── owl_to_json.py      ← Regeneration script — run after editing in Protégé
